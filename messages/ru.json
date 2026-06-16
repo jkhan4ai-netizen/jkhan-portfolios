@@ -1,0 +1,89 @@
+{
+  "Nav": {
+    "home": "Главная",
+    "portfolio": "Портфолио",
+    "about": "Обо мне",
+    "services": "Услуги",
+    "contact": "Контакты",
+    "hireMe": "Заказать проект"
+  },
+  "Hero": {
+    "greeting": "Привет, я",
+    "name": "Jkhan",
+    "role": "Графический & Моушн Дизайнер",
+    "subtitle": "Я вывожу ваш бренд на новый уровень с помощью современного графического и моушн дизайна.",
+    "viewWork": "Смотреть работы",
+    "contactMe": "Связаться",
+    "findMe": "Где меня найти"
+  },
+  "Portfolio": {
+    "title": "Мои работы",
+    "subtitle": "Избранные проекты и примеры работ",
+    "categories": {
+      "all": "Все",
+      "motion-graphics": "Моушн Графика",
+      "youtube-thumbnails": "YouTube Превью",
+      "stream-overlays": "Оверлеи для Стримов",
+      "video-editing": "Видеомонтаж",
+      "ui-ux": "UI/UX Дизайн",
+      "branding-print": "Брендинг и Печать"
+    },
+    "viewProject": "Смотреть",
+    "noWorks": "Пока нет работ",
+    "loading": "Загрузка..."
+  },
+  "About": {
+    "title": "Обо мне",
+    "subtitle": "Кто я и что умею",
+    "whoAmI": "Кто я?",
+    "skills": "Мои Навыки",
+    "tools": "Инструменты",
+    "bio": "Я профессиональный графический и моушн дизайнер. Имею опыт в создании визуальной идентичности брендов, YouTube контента, оверлеев для стримов и видеомонтажа.",
+    "experience": "Опыт"
+  },
+  "Services": {
+    "title": "Услуги",
+    "subtitle": "Профессиональные дизайн-услуги",
+    "order": "Заказать",
+    "popular": "Популярное",
+    "includes": "Что включено:"
+  },
+  "Contact": {
+    "letsWork": "Давайте работать вместе",
+    "emailMe": "Напишите мне на почту",
+    "emailDesc": "Для рабочих вопросов и сотрудничества",
+    "socials": "Telegram и Instagram",
+    "socialsDesc": "Быстрые ответы в соцсетях",
+    "title": "Связаться",
+    "subtitle": "Давайте обсудим ваш проект",
+    "name": "Ваше имя",
+    "email": "Ваш Email",
+    "emailOrTg": "Email или Telegram",
+    "phone": "Номер телефона",
+    "message": "Сообщение",
+    "service": "Выберите услугу",
+    "selectService": "Выберите услугу",
+    "servicesOptions": {
+      "motion": "Моушн дизайн",
+      "branding": "Брендинг",
+      "thumbnail": "Создание превью",
+      "video": "Видеомонтаж",
+      "other": "Другое"
+    },
+    "send": "Отправить",
+    "sending": "Отправка...",
+    "agreement": "Я согласен на обработку персональных данных",
+    "success": "Успешно!",
+    "successMessage": "Ваше сообщение успешно отправлено. Я свяжусь с вами в ближайшее время.",
+    "error": "Произошла ошибка. Попробуйте снова.",
+    "namePlaceholder": "Введите ваше имя",
+    "emailPlaceholder": "email@example.com",
+    "emailOrTgPlaceholder": "email@example.com или @username",
+    "phonePlaceholder": "+7 (999) 000-00-00",
+    "messagePlaceholder": "Расскажите о вашем проекте..."
+  },
+  "Footer": {
+    "rights": "Все права защищены",
+    "madeWith": "Сделано с любовью"
+  }
+}

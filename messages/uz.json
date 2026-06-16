@@ -1,0 +1,89 @@
+{
+  "Nav": {
+    "home": "Asosiy",
+    "portfolio": "Portfolio",
+    "about": "Men haqimda",
+    "services": "Xizmatlar",
+    "contact": "Aloqa",
+    "hireMe": "Buyurtma berish"
+  },
+  "Hero": {
+    "greeting": "Salom, men",
+    "name": "Jkhan",
+    "role": "Grafik va Motion Dizayner",
+    "subtitle": "Zamonaviy grafik va motion dizayn orqali brendingizni yangi darajaga olib chiqaman.",
+    "viewWork": "Ishlarni ko'rish",
+    "contactMe": "Bog'lanish",
+    "findMe": "Meni toping"
+  },
+  "Portfolio": {
+    "title": "Mening ishlarim",
+    "subtitle": "Tanlangan loyihalar va ish namunalari",
+    "categories": {
+      "all": "Barchasi",
+      "motion-graphics": "Motion Graphics",
+      "youtube-thumbnails": "YouTube Thumbnails",
+      "stream-overlays": "Stream Overlays",
+      "video-editing": "Video Montaj",
+      "ui-ux": "UI/UX Dizayn",
+      "branding-print": "Brending va Bosma"
+    },
+    "viewProject": "Ko'rish",
+    "noWorks": "Hozircha ishlar yo'q",
+    "loading": "Yuklanmoqda..."
+  },
+  "About": {
+    "title": "Men haqimda",
+    "subtitle": "Men kimman va nima qila olaman",
+    "whoAmI": "Men kimman?",
+    "skills": "Ko'nikmalarim",
+    "tools": "Asboblar va Dasturlar",
+    "bio": "Men professional grafik va motion dizaynerman. Brendlarning vizual identifikatsiyasi, YouTube kontenti, stream overlaylari va video montaj qilish bo'yicha tajribaga egaman.",
+    "experience": "Tajriba"
+  },
+  "Services": {
+    "title": "Xizmatlar va Narxlar",
+    "subtitle": "Sizning ehtiyojlaringizga moslashtirilgan professional dizayn xizmatlari",
+    "order": "Buyurtma berish",
+    "popular": "Ommabop",
+    "includes": "Nimalarni o'z ichiga oladi:"
+  },
+  "Contact": {
+    "letsWork": "Keling, birga ishlaymiz",
+    "emailMe": "Email orqali yozish",
+    "emailDesc": "Loyiha va hamkorlik masalalari uchun",
+    "socials": "Telegram va Instagram",
+    "socialsDesc": "Ijtimoiy tarmoqlarda tezkor javoblar",
+    "title": "Bog'lanish",
+    "subtitle": "Loyihangizni muhokama qilamiz",
+    "name": "Ismingiz",
+    "email": "Emailingiz",
+    "emailOrTg": "Email yoki Telegram",
+    "phone": "Telefon raqami",
+    "message": "Xabar",
+    "service": "Xizmatni tanlang",
+    "selectService": "Xizmat turini tanlang",
+    "servicesOptions": {
+      "motion": "Motion Dizayn",
+      "branding": "Brending",
+      "thumbnail": "Eskiz (Preview) yaratish",
+      "video": "Video Montaj",
+      "other": "Boshqa"
+    },
+    "send": "Yuborish",
+    "sending": "Yuborilmoqda...",
+    "agreement": "Shaxsiy ma'lumotlarim qayta ishlanishiga roziman",
+    "success": "Muvaffaqiyatli!",
+    "successMessage": "Xabaringiz muvaffaqiyatli yuborildi. Tez orada siz bilan bog'lanaman.",
+    "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring.",
+    "namePlaceholder": "Ismingizni kiriting",
+    "emailPlaceholder": "email@example.com",
+    "emailOrTgPlaceholder": "email@example.com yoki @username",
+    "phonePlaceholder": "+998 90 123 45 67",
+    "messagePlaceholder": "Loyihangiz haqida gapirib bering..."
+  },
+  "Footer": {
+    "rights": "Barcha huquqlar himoyalangan",
+    "madeWith": "Mehr bilan yasalgan"
+  }
+}

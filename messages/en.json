@@ -1,0 +1,89 @@
+{
+  "Nav": {
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "hireMe": "Hire me"
+  },
+  "Hero": {
+    "greeting": "Hi, I'm",
+    "name": "Jkhan",
+    "role": "Graphic & Motion Designer",
+    "subtitle": "I elevate your brand with modern graphic and motion design.",
+    "viewWork": "View Work",
+    "contactMe": "Contact Me",
+    "findMe": "Find me"
+  },
+  "Portfolio": {
+    "title": "My Work",
+    "subtitle": "Featured projects and work examples",
+    "categories": {
+      "all": "All",
+      "motion-graphics": "Motion Graphics",
+      "youtube-thumbnails": "YouTube Thumbnails",
+      "stream-overlays": "Stream Overlays",
+      "video-editing": "Video Editing",
+      "ui-ux": "UI/UX Design",
+      "branding-print": "Branding & Print"
+    },
+    "viewProject": "View Project",
+    "noWorks": "No works available yet",
+    "loading": "Loading..."
+  },
+  "About": {
+    "title": "About Me",
+    "subtitle": "Who I am and what I do",
+    "whoAmI": "Who am I?",
+    "skills": "My Skills",
+    "tools": "Tools & Software",
+    "bio": "I am a professional graphic and motion designer with experience in creating visual identities, YouTube content, stream overlays, and video editing.",
+    "experience": "Experience"
+  },
+  "Services": {
+    "title": "Services & Pricing",
+    "subtitle": "Professional design services tailored to your needs",
+    "order": "Order Now",
+    "popular": "Popular",
+    "includes": "What's included:"
+  },
+  "Contact": {
+    "letsWork": "Let's work together",
+    "emailMe": "Email me directly",
+    "emailDesc": "For project inquiries & collaborations",
+    "socials": "Telegram & Instagram",
+    "socialsDesc": "Quick replies via social media",
+    "title": "Get in Touch",
+    "subtitle": "Let's discuss your project",
+    "name": "Your Name",
+    "email": "Your Email",
+    "emailOrTg": "Email or Telegram",
+    "phone": "Phone Number",
+    "message": "Message",
+    "service": "Select Service",
+    "selectService": "Choose a service",
+    "servicesOptions": {
+      "motion": "Motion Design",
+      "branding": "Branding Package",
+      "thumbnail": "Thumbnail Design",
+      "video": "Full Video Editing",
+      "other": "Other Inquiry"
+    },
+    "send": "Send Message",
+    "sending": "Sending...",
+    "agreement": "I agree to the processing of personal data",
+    "success": "Success!",
+    "successMessage": "Your message has been sent successfully. I'll get back to you soon.",
+    "error": "An error occurred. Please try again.",
+    "namePlaceholder": "Enter your name",
+    "emailPlaceholder": "email@example.com",
+    "emailOrTgPlaceholder": "email@example.com or @username",
+    "phonePlaceholder": "+1 234 567 8900",
+    "messagePlaceholder": "Tell me about your project..."
+  },
+  "Footer": {
+    "rights": "All rights reserved",
+    "madeWith": "Made with love"
+  }
+}
